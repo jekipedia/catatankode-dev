@@ -1,0 +1,189 @@
+2026-12-19T02:47:14.738Z LOG [testBuild] start type=blog web-name=catatankode.dev web-type=blog
+2026-12-19T02:47:14.741Z LOG [build] start id=catatankode-dev model=blog provider=random
+2026-12-19T02:48:20.254Z LOGGER [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":65407,"promptChars":5477,"chars":8042}
+{
+  "contentSchema": 3,
+  "site": {
+    "tagline": "Catatan teknologi yang ringkas dan praktis untuk developer.",
+    "seo": {
+      "title": "Catatan Kode — Blog Teknologi Andi Pratama",
+      "description": "Blog pribadi Andi Pratama berisi catatan pemrograman, tip web praktis, dan ulasan perangkat untuk developer dan pembelajar teknologi.",
+      "keywords": ["pemrograman", "tips web", "ulasan perangkat", "blog developer", "catatan teknologi"]
+    }
+  },
+  "pages": {
+    "home": {
+      "section#hero": {
+        "p.eyebrow": "Blog Teknologi",
+        "h1.title": "Belajar teknologi lewat catatan yang jernih dan praktis",
+        "p.description": "Catatan Kode adalah jurnal online Andi Pratama: tutorial pemrograman, tip web sehari-hari, dan ulasan perangkat yang membantumu bekerja lebih efisien.",
+        "img.media": {
+          "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+        },
+        "div.actions": {
+          "a.action": {
+            "text": "Baca Artikel",
+            "href": "/blog"
+          }
+        }
+      },
+      "section#benefits": {
+        "p.eyebrow": "Topik yang Dibahas",
+        "div#benefits": [
+          {
+            "title": "Pemrograman",
+            "desc": "Tutorial dan catatan belajar bahasa pemrograman, dari konsep dasar sampai pola yang dipakai di proyek nyata.",
+            "image": ""
+          },
+          {
+            "title": "Tip Web",
+            "desc": "Cara praktis merapikan HTML, CSS, dan JavaScript agar situsmu lebih cepat, rapi, dan mudah dirawat.",
+            "image": ""
+          },
+          {
+            "title": "Ulasan Perangkat",
+            "desc": "Penilaian jujur laptop, periferal, dan perkakas kerja lain—berdasarkan pemakaian harian untuk koding.",
+            "image": ""
+          },
+          {
+            "title": "Karier & Produktivitas",
+            "desc": "Catatan seputar alur kerja, dokumentasi, dan kebiasaan kecil yang bikin pekerjaan developer lebih tenang.",
+            "image": ""
+          }
+        ]
+      },
+      "section#about": {
+        "h2.title": "Ditulis oleh Andi Pratama, dari pengalaman harian",
+        "p.description": "Saya menulis untuk merapikan pikiran dan berbagi apa yang saya pelajari. Setiap artikel berangkat dari masalah nyata, dicoba sendiri, lalu dirangkum agar bisa langsung kamu pakai—tanpa basa-basi dan tanpa istilah yang bikin bingung.",
+        "img.media": {
+          "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6"
+        }
+      },
+      "section#cta": {
+        "h2.title": "Ada pertanyaan, ide, atau ingin berkolaborasi?",
+        "p.description": "Saya senang berdiskusi soal teknologi, menerima koreksi, atau membahas topik yang ingin kamu baca. Kirim surel ke saya@catatankode.dev atau kenali dulu latar belakang penulis.",
+        "div.actions": {
+          "a.action": {
+            "text": "Tentang Penulis",
+            "href": "/tentang"
+          }
+        }
+      }
+    },
+    "posts": {
+      "div#intro": [
+        {
+          "title": "Semua Catatan",
+          "desc": "Kumpulan tulisan seputar pemrograman, tip web, dan ulasan perangkat yang disusun agar mudah dipahami dan langsung bisa dipraktikkan."
+        }
+      ],
+      "div#posts": [
+        {
+          "title": "Dasar Git untuk Pemula: Alur Kerja yang Sering Dipakai",
+          "desc": "Memahami commit, branch, dan merge lewat contoh nyata yang ringkas, cukup untuk mulai bekerja dalam tim.",
+          "image": "",
+          "date": "12 Desember 2026"
+        },
+        {
+          "title": "CSS Grid dan Flexbox: Kapan Pakai yang Mana",
+          "desc": "Panduan memilih antara Grid dan Flexbox beserta contoh tata letak yang umum dijumpai di halaman web.",
+          "image": "",
+          "date": "28 November 2026"
+        },
+        {
+          "title": "Merapikan Kode JavaScript dengan Pola Sederhana",
+          "desc": "Beberapa kebiasaan kecil menulis fungsi dan modul agar kode lebih mudah dibaca dan diuji.",
+          "image": "",
+          "date": "9 November 2026"
+        },
+        {
+          "title": "Ulasan Laptop Tipis untuk Koding Harian",
+          "desc": "Catatan pemakaian setelah beberapa bulan: kenyamanan papan ketik, layar, daya tahan baterai, dan nilai harganya.",
+          "image": "",
+          "date": "21 Oktober 2026"
+        },
+        {
+          "title": "Menulis Dokumentasi Proyek yang Benar-Benar Dibaca",
+          "desc": "Cara menyusun README dan catatan teknis yang menjawab pertanyaan pembaca sejak kalimat pertama.",
+          "image": "",
+          "date": "3 Oktober 2026"
+        },
+        {
+          "title": "Deploy Situs Statis dengan Biaya Hampir Nol",
+          "desc": "Langkah ringkas menyiapkan repositori, domain, dan proses publikasi otomatis untuk situs sederhana.",
+          "image": "",
+          "date": "17 September 2026"
+        }
+      ]
+    },
+    "post": {
+      "div#intro": [
+        {
+          "title": "Catatan Terbaru",
+          "desc": "Setiap artikel ditulis dari pengalaman langsung, diuji sendiri, lalu disusun bertahap agar mudah diikuti siapa pun yang sedang belajar."
+        }
+      ],
+      "div#post": [
+        {
+          "title": "Ringkasan",
+          "desc": "Tulisan dibuka dengan inti masalah dan siapa yang paling terbantu olehnya, sehingga kamu bisa memutuskan迅 cepat apakah artikel ini relevan."
+        },
+        {
+          "title": "Langkah Praktis",
+          "desc": "Bagian utama berisi langkah demi langkah yang bisa langsung dicoba, lengkap dengan alasan di balik setiap pilihan."
+        },
+        {
+          "title": "Hal yang Sering Terlewat",
+          "desc": "Pengalaman saat mencoba sendiri sering memunculkan catatan kecil yang justru paling menghemat waktu pembaca."
+        },
+        {
+          "title": "Kesimpulan",
+          "desc": "Penutup merangkum poin penting dan menyarankan langkah lanjutan atau bacaan lain yang berkaitan."
+        }
+      ]
+    },
+    "about": {
+      "div#intro": [
+        {
+          "title": "Tentang Catatan Kode",
+          "desc": "Catatan Kode adalah blog pribadi Andi Pratama—tempat menyimpan pelajaran pemrograman, tip web, dan ulasan perangkat yang dibagikan secara terbuka."
+        }
+      ],
+      "div#story": [
+        {
+          "title": "Awal Mula",
+          "desc": "Catatan Kode bermula dari kebiasaan sederhana: mencatat solusi setiap kali menemui masalah teknis, supaya tidak perlu mencari jawaban yang sama dua kali."
+        },
+        {
+          "title": "Apa yang Ditulis",
+          "desc": "Sebagian besar tulisan berangkat dari proyek kecil, kendala di pekerjaan harian, atau perangkat yang benar-benar dipakai, bukan sekadar tren sesaat."
+        },
+        {
+          "title": "Cara Menulis",
+          "desc": "Setiap artikel diusahakan singkat, jujur, dan mudah diikuti: tunjukkan masalahnya, jelaskan solusinya, lalu sebutkan batasannya."
+        },
+        {
+          "title": "Terhubung",
+          "desc": "Terbuka untuk koreksi, pertanyaan, dan ajakan berkolaborasi lewat surel di saya@catatankode.dev. Kirim pesan kapan saja—biasanya dibalas dalam beberapa hari."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Tahun berdiri dan riwayat pribadi tidak disebutkan, jadi bagian cerita di halaman Tentang ditulis tanpa tanggal atau angka tahun.",
+    "Alamat lengkap dari wizard hanya menunjukkan wilayah Indonesia; halaman Tentang sengaja tidak mencantumkan alamat jalan demi privasi.",
+    "Karena situs ini model blog dan tidak memiliki halaman kontak terpisah, ajakan menghubungi diarahkan ke surel dan tautan ke halaman /tentang.",
+    "Tanggal pada daftar artikel adalah contoh tanggal publikasi yang bisa disesuaikan operator.",
+    "Gambar hero dan bagian tentang memakai foto Unsplash yang relevan dengan aktivitas koding; gambar untuk kartu topik dan artikel dibiarkan kosong karena tidak ada URL yang benar-benar dipastikan.",
+    "Detail alamat (kode wilayah) tidak diterjemahkan menjadi nama kota/provinsi untuk menghindari kesalahan asumsi."
+  ]
+}
+2026-12-19T02:48:20.256Z LOG [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":65407,"promptChars":5477,"chars":8042}
+2026-12-19T02:48:20.260Z LOG [build] ai ok attempts=1 pages=4
+2026-12-19T02:48:20.263Z LOG [build] cms tables ok: content(4), homepage(24), posts(2)
+2026-12-19T02:48:21.018Z LOG [site] seed start tables=content,homepage,posts
+2026-12-19T02:48:44.050Z LOG [site] seed ok tables=content(4),homepage(24),posts(2)
+2026-12-19T02:48:57.266Z LOG [build] site ok sheet=1oMMyEXHzic-kVpn9EhIH_x7akQ09ys-YH3cYGBkCjCc checked=3
+2026-12-19T02:48:57.387Z LOG [build] runtime ok files=index.html,app.js,favicon.svg,styles.css capabilities=animations,article,carousel,core,http-service,menu,router,section,theme
+2026-12-19T02:49:04.120Z LOG [testBuild] partial: Preset "catatankode-dev" selesai dirajut (1 panggilan model, 4 halaman).
+2026-12-19T02:49:04.121Z LOG [testBuild] sheet={"title":"catatankode-dev","url":"https://docs.google.com/spreadsheets/d/1oMMyEXHzic-kVpn9EhIH_x7akQ09ys-YH3cYGBkCjCc/edit"} repo={"title":"jekipedia/catatankode-dev","url":"https://github.com/jekipedia/catatankode-dev"} live={"title":"catatankode-dev","url":"https://jekipedia.github.io/catatankode-dev/"} cms=yes
