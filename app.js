@@ -13,21 +13,21 @@ const PRESET = {
   },
   "model": "blog",
   "theme": "default",
-  "colorTheme": "chocolaris",
+  "colorTheme": "green-bliss",
+  "colorMode": "dark",
   "site": {
     "name": "catatankode.dev",
     "locale": "id",
-    "tagline": "Catatan teknologi yang jujur, praktis, dan terus diperbarui.",
+    "tagline": "Catatan teknologi yang ringkas dan praktis untuk developer.",
     "seo": {
-      "title": "catatankode.dev — Catatan Teknologi & Pemrograman",
-      "description": "Blog pribadi Andi Pratama tentang pemrograman, tips web, dan ulasan perangkat. Ditulis dengan sederhana agar mudah dipahami dan dipakai.",
+      "title": "Catatan Kode — Blog Teknologi Andi Pratama",
+      "description": "Blog pribadi Andi Pratama berisi catatan pemrograman, tip web praktis, dan ulasan perangkat untuk developer dan pembelajar teknologi.",
       "keywords": [
-        "catatan kode",
         "pemrograman",
         "tips web",
         "ulasan perangkat",
-        "blog teknologi",
-        "belajar coding"
+        "blog developer",
+        "catatan teknologi"
       ]
     }
   },
@@ -58,10 +58,6 @@ const PRESET = {
                 "href": "/blog"
               },
               {
-                "label": "Artikel",
-                "href": "/blog/:id"
-              },
-              {
                 "label": "Tentang",
                 "href": "/tentang"
               }
@@ -71,17 +67,17 @@ const PRESET = {
         "section#hero": {
           "content": {
             "p.eyebrow": {
-              "content": "Catatan teknologi & pemrograman"
+              "content": "Blog Teknologi"
             },
             "h1.title": {
-              "content": "Belajar teknologi lewat catatan yang jujur dan praktis"
+              "content": "Belajar teknologi lewat catatan yang jernih dan praktis"
             },
             "p.description": {
-              "content": "catatankode.dev adalah tempat saya, Andi Pratama, membagikan catatan seputar pemrograman, tip web, dan ulasan perangkat. Semua ditulis dari pengalaman langsung, dengan bahasa yang mudah diikuti."
+              "content": "Catatan Kode adalah jurnal online Andi Pratama: tutorial pemrograman, tip web sehari-hari, dan ulasan perangkat yang membantumu bekerja lebih efisien."
             },
             "img.media": {
               "attrs": {
-                "src": "",
+                "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
                 "alt": ""
               }
             },
@@ -91,7 +87,7 @@ const PRESET = {
                   "attrs": {
                     "href": "/blog"
                   },
-                  "content": "Baca Catatan Terbaru"
+                  "content": "Baca Artikel"
                 }
               }
             }
@@ -100,7 +96,7 @@ const PRESET = {
         "section#benefits": {
           "content": {
             "p.eyebrow": {
-              "content": "Kenapa membaca di sini"
+              "content": "Topik yang Dibahas"
             },
             "div#benefits": {
               "builder": "carousel",
@@ -110,23 +106,23 @@ const PRESET = {
               },
               "content": [
                 {
-                  "title": "Tutorial pemrograman yang bisa langsung dipakai",
-                  "desc": "Setiap tutorial disusun langkah demi langkah, lengkap dengan contoh kode dan penjelasan alasan di baliknya, sehingga bisa langsung kamu coba di proyek sendiri.",
+                  "title": "Pemrograman",
+                  "desc": "Tutorial dan catatan belajar bahasa pemrograman, dari konsep dasar sampai pola yang dipakai di proyek nyata.",
                   "image": ""
                 },
                 {
-                  "title": "Tips web yang ringkas dan relevan",
-                  "desc": "Catatan singkat tentang performa, aksesibilitas, dan praktik terbaik pengembangan web yang sering terlewat, ditulis tanpa basa-basi.",
+                  "title": "Tip Web",
+                  "desc": "Cara praktis merapikan HTML, CSS, dan JavaScript agar situsmu lebih cepat, rapi, dan mudah dirawat.",
                   "image": ""
                 },
                 {
-                  "title": "Ulasan perangkat tanpa bias",
-                  "desc": "Pandangan jujur tentang perangkat dan alat yang saya pakai sehari-hari, termasuk kelebihan, kekurangan, dan untuk siapa alat tersebut cocok.",
+                  "title": "Ulasan Perangkat",
+                  "desc": "Penilaian jujur laptop, periferal, dan perkakas kerja lain—berdasarkan pemakaian harian untuk koding.",
                   "image": ""
                 },
                 {
-                  "title": "Catatan belajar yang terbuka",
-                  "desc": "Saya juga menulis kesalahan dan pelajaran yang saya dapat saat belajar, supaya kamu bisa melewati jalan yang sama dengan lebih cepat.",
+                  "title": "Karier & Produktivitas",
+                  "desc": "Catatan seputar alur kerja, dokumentasi, dan kebiasaan kecil yang bikin pekerjaan developer lebih tenang.",
                   "image": ""
                 }
               ]
@@ -136,14 +132,14 @@ const PRESET = {
         "section#about": {
           "content": {
             "h2.title": {
-              "content": "Tentang catatankode.dev"
+              "content": "Ditulis oleh Andi Pratama, dari pengalaman harian"
             },
             "p.description": {
-              "content": "catatankode.dev dikelola oleh Andi Pratama sebagai ruang untuk mendokumentasikan perjalanan belajar teknologi. Fokusnya sederhana: menulis catatan yang jelas, dapat diuji, dan bermanfaat bagi siapa pun yang sedang membangun sesuatu di web."
+              "content": "Saya menulis untuk merapikan pikiran dan berbagi apa yang saya pelajari. Setiap artikel berangkat dari masalah nyata, dicoba sendiri, lalu dirangkum agar bisa langsung kamu pakai—tanpa basa-basi dan tanpa istilah yang bikin bingung."
             },
             "img.media": {
               "attrs": {
-                "src": "",
+                "src": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
                 "alt": ""
               }
             }
@@ -152,18 +148,18 @@ const PRESET = {
         "section#cta": {
           "content": {
             "h2.title": {
-              "content": "Ada topik yang ingin dibahas?"
+              "content": "Ada pertanyaan, ide, atau ingin berkolaborasi?"
             },
             "p.description": {
-              "content": "Saya senang menerima pertanyaan, koreksi, atau usulan topik. Kirim pesan lewat email dan mari berdiskusi."
+              "content": "Saya senang berdiskusi soal teknologi, menerima koreksi, atau membahas topik yang ingin kamu baca. Kirim surel ke saya@catatankode.dev atau kenali dulu latar belakang penulis."
             },
             "div.actions": {
               "content": {
                 "a.action": {
                   "attrs": {
-                    "href": "mailto:saya@catatankode.dev"
+                    "href": "/tentang"
                   },
-                  "content": "Kirim Email"
+                  "content": "Tentang Penulis"
                 }
               }
             }
@@ -201,10 +197,6 @@ const PRESET = {
                 "href": "/blog"
               },
               {
-                "label": "Artikel",
-                "href": "/blog/:id"
-              },
-              {
                 "label": "Tentang",
                 "href": "/tentang"
               }
@@ -215,35 +207,41 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {},
-            {}
+            {
+              "title": "Semua Catatan",
+              "desc": "Kumpulan tulisan seputar pemrograman, tip web, dan ulasan perangkat yang disusun agar mudah dipahami dan langsung bisa dipraktikkan."
+            }
           ]
         },
         "div#posts": {
           "builder": "article",
           "isRoot": true,
-          "content": [
-            {
-              "title": "Memulai Proyek Web Pertama: Panduan dari Nol",
-              "excerpt": "Langkah awal menyiapkan struktur proyek, memilih alat, dan menjaga kode tetap rapi sejak hari pertama.",
-              "date": "12 Desember 2026"
-            },
-            {
-              "title": "Tips Web: Tiga Cara Sederhana Mempercepat Halaman",
-              "excerpt": "Mengurangi ukuran gambar, memanfaatkan cache, dan menunda skrip yang tidak perlu untuk halaman yang lebih cepat.",
-              "date": "5 Desember 2026"
-            },
-            {
-              "title": "Ulasan Laptop Kerja untuk Pengembang Web",
-              "excerpt": "Catatan pemakaian setelah beberapa bulan: kenyamanan keyboard, daya tahan baterai, dan performa untuk kompilasi.",
-              "date": "28 November 2026"
-            },
-            {
-              "title": "Kesalahan yang Sering Saya Lakukan Saat Belajar Pemrograman",
-              "excerpt": "Pelajaran pribadi tentang menulis kode, membaca dokumentasi, dan pentingnya membangun proyek kecil.",
-              "date": "20 November 2026"
-            }
-          ]
+          "content": {
+            "data": [
+              {
+                "title": "Tips Merawat Kulit",
+                "slug": "tips-merawat-kulit",
+                "category": "Tips",
+                "tags": "kulit, perawatan",
+                "summary": "Cara sederhana merawat produk kulit.",
+                "body": "Rawat produk kulit dengan lap kering dan krim khusus sebulan sekali.",
+                "imageUrl": "https://picsum.photos/seed/kulit/600/400",
+                "date": "2026-12-18",
+                "author": "Budi Santoso"
+              },
+              {
+                "title": "Dari Bengkel ke Toko",
+                "slug": "dari-bengkel-ke-toko",
+                "category": "Kabar",
+                "tags": "usaha",
+                "summary": "Perjalanan usaha kerajinan kulit.",
+                "body": "Berawal dari bengkel kecil di Braga, kini punya toko sendiri.",
+                "imageUrl": "https://picsum.photos/seed/bengkel/600/400",
+                "date": "2026-12-10",
+                "author": "Budi Santoso"
+              }
+            ]
+          }
         }
       },
       "modules": [
@@ -276,10 +274,6 @@ const PRESET = {
                 "href": "/blog"
               },
               {
-                "label": "Artikel",
-                "href": "/blog/:id"
-              },
-              {
                 "label": "Tentang",
                 "href": "/tentang"
               }
@@ -290,18 +284,32 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {},
-            {}
+            {
+              "title": "Catatan Terbaru",
+              "desc": "Setiap artikel ditulis dari pengalaman langsung, diuji sendiri, lalu disusun bertahap agar mudah diikuti siapa pun yang sedang belajar."
+            }
           ]
         },
         "div#post": {
           "builder": "article",
           "isRoot": true,
           "content": [
-            {},
-            {},
-            {},
-            {}
+            {
+              "title": "Ringkasan",
+              "desc": "Tulisan dibuka dengan inti masalah dan siapa yang paling terbantu olehnya, sehingga kamu bisa memutuskan迅 cepat apakah artikel ini relevan."
+            },
+            {
+              "title": "Langkah Praktis",
+              "desc": "Bagian utama berisi langkah demi langkah yang bisa langsung dicoba, lengkap dengan alasan di balik setiap pilihan."
+            },
+            {
+              "title": "Hal yang Sering Terlewat",
+              "desc": "Pengalaman saat mencoba sendiri sering memunculkan catatan kecil yang justru paling menghemat waktu pembaca."
+            },
+            {
+              "title": "Kesimpulan",
+              "desc": "Penutup merangkum poin penting dan menyarankan langkah lanjutan atau bacaan lain yang berkaitan."
+            }
           ]
         }
       }
@@ -332,10 +340,6 @@ const PRESET = {
                 "href": "/blog"
               },
               {
-                "label": "Artikel",
-                "href": "/blog/:id"
-              },
-              {
                 "label": "Tentang",
                 "href": "/tentang"
               }
@@ -346,18 +350,32 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {},
-            {}
+            {
+              "title": "Tentang Catatan Kode",
+              "desc": "Catatan Kode adalah blog pribadi Andi Pratama—tempat menyimpan pelajaran pemrograman, tip web, dan ulasan perangkat yang dibagikan secara terbuka."
+            }
           ]
         },
         "div#story": {
           "builder": "article",
           "isRoot": true,
           "content": [
-            {},
-            {},
-            {},
-            {}
+            {
+              "title": "Awal Mula",
+              "desc": "Catatan Kode bermula dari kebiasaan sederhana: mencatat solusi setiap kali menemui masalah teknis, supaya tidak perlu mencari jawaban yang sama dua kali."
+            },
+            {
+              "title": "Apa yang Ditulis",
+              "desc": "Sebagian besar tulisan berangkat dari proyek kecil, kendala di pekerjaan harian, atau perangkat yang benar-benar dipakai, bukan sekadar tren sesaat."
+            },
+            {
+              "title": "Cara Menulis",
+              "desc": "Setiap artikel diusahakan singkat, jujur, dan mudah diikuti: tunjukkan masalahnya, jelaskan solusinya, lalu sebutkan batasannya."
+            },
+            {
+              "title": "Terhubung",
+              "desc": "Terbuka untuk koreksi, pertanyaan, dan ajakan berkolaborasi lewat surel di saya@catatankode.dev. Kirim pesan kapan saja—biasanya dibalas dalam beberapa hari."
+            }
           ]
         }
       }
@@ -367,17 +385,25 @@ const PRESET = {
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbx-yPrrmJSTxRENatzbW_AOtT-pGZzAAiZs0cfPaRW5Ap7tJEgPygg__Vbr9Ptj8_7d/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxJ9jJTNcgG2MzBcM71cy26GK8iQZs-gh7wVuAeN1Jbxi47z5oZtOb9aPr0jjG_sx2W/exec",
       "params": {
-        "apiKey": "CMSmPoBzNe2UfAEm4Si8uxlwbRKkLVVNJPT3"
+        "apiKey": "CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"
       }
     },
     {
       "id": "homepage",
       "sheet": "homepage",
-      "endpoint": "https://script.google.com/macros/s/AKfycbx-yPrrmJSTxRENatzbW_AOtT-pGZzAAiZs0cfPaRW5Ap7tJEgPygg__Vbr9Ptj8_7d/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxJ9jJTNcgG2MzBcM71cy26GK8iQZs-gh7wVuAeN1Jbxi47z5oZtOb9aPr0jjG_sx2W/exec",
       "params": {
-        "apiKey": "CMSmPoBzNe2UfAEm4Si8uxlwbRKkLVVNJPT3"
+        "apiKey": "CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"
+      }
+    },
+    {
+      "id": "posts",
+      "sheet": "posts",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxJ9jJTNcgG2MzBcM71cy26GK8iQZs-gh7wVuAeN1Jbxi47z5oZtOb9aPr0jjG_sx2W/exec",
+      "params": {
+        "apiKey": "CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"
       }
     }
   ],
@@ -395,12 +421,9 @@ const PRESET = {
       "address-kecamatan": "2037",
       "address-kelurahan": "27380",
       "address-kodepos": "16670",
-      "confirmation": true,
-      "detail-product": [
-        {}
-      ]
+      "confirmation": true
     },
-    "generatedAt": "2026-12-18T00:23:48.246Z"
+    "generatedAt": "2026-12-19T02:47:14.741Z"
   }
 };
 
@@ -446,7 +469,7 @@ function homepageSeed(seed) {
 
 /** The CMS sometimes echoes the header labels as data[0]; never treat that as a node. */
 function homepageHeaderRow(row) {
-  return String(homepageRow(row, "uid")) === "uid" || String(homepageRow(row, "component")) === "component";
+  return String(homepageRow(row, "key")) === "key" || String(homepageRow(row, "component")) === "component";
 }
 
 function homepageAt(root, path) {
@@ -458,16 +481,16 @@ function homepageAt(root, path) {
   return current;
 }
 
-/** Patches the AST by uid: text → node.content, imageUrl → attrs.src, item → payload fields. */
+/** Patches the AST by composite key: text → node.content, imageUrl → attrs.src, item → payload fields. */
 function homepageApply(page, plan, rows) {
-  const byUid = {};
+  const byKey = {};
   (rows || []).forEach((row) => {
     if (homepageHeaderRow(row)) return;
-    const uid = String(homepageRow(row, "uid") || "").trim();
-    if (uid) byUid[uid] = row;
+    const key = String(homepageRow(row, "key") || "").trim();
+    if (key) byKey[key] = row;
   });
   (plan || []).forEach((entry) => {
-    const row = byUid[entry.uid];
+    const row = byKey[entry.key];
     if (!row) return;
     const target = homepageAt(page, entry.path);
     if (!target || typeof target !== "object") return;
@@ -504,6 +527,25 @@ async function homepageHydrate(page, plan, http, query) {
   homepageApply(page, plan, payload.data);
 }
 
+/** Fills one catalogue list node from its Sheet; baked rows stay on failure/empty. */
+async function catalogueHydrate(pages, specs, http) {
+  if (!http || !Array.isArray(specs)) return;
+  for (const spec of specs) {
+    let payload;
+    try {
+      payload = await http.get(spec.query);
+    } catch (error) {
+      console.warn("[catalogue]", spec.query && spec.query.sheetName, error);
+      continue;
+    }
+    if (!payload || payload.success === false || !Array.isArray(payload.data) || !payload.data.length) continue;
+    const page = pages[spec.route];
+    const node = page && page[spec.node];
+    if (!node || typeof node !== "object") continue;
+    node.content = spec.shape === "items" ? { items: payload.data } : spec.shape === "data" ? { data: payload.data } : payload.data;
+  }
+}
+
 
 const assets = {
   modules: {
@@ -529,37 +571,52 @@ registry.register("article", () => ({ path: "@aio-ui/article" }));
 registry.register("carousel", () => ({ path: "@aio-ui/carousel" }));
 registry.register("menu", () => ({ path: "@aio-ui/menu" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
-const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSmPoBzNe2UfAEm4Si8uxlwbRKkLVVNJPT3"};
-const HOMEPAGE_SEED = {"prefix":"aio:catatankode-dev:0.3.4:2026-12-18T00:23:48.246Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSmPoBzNe2UfAEm4Si8uxlwbRKkLVVNJPT3"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Catatan teknologi & pemrograman"},{"uid":"h-002-c002","name":"title","text":"Belajar teknologi lewat catatan yang jujur dan praktis"},{"uid":"h-002-c003","name":"description","text":"catatankode.dev adalah tempat saya, Andi Pratama, membagikan catatan seputar pemrograman, tip web, dan ulasan perangkat. Semua ditulis dari pengalaman langsung, dengan bahasa yang mudah diikuti."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Baca Catatan Terbaru"},{"uid":"h-003","name":"benefits","content":"h-003-c001, h-003-c002"},{"uid":"h-003-c001","name":"eyebrow","text":"Kenapa membaca di sini"},{"uid":"h-003-c002","component":"carousel","name":"benefits","content":"h-003-c002-gc001, h-003-c002-gc002, h-003-c002-gc003, h-003-c002-gc004"},{"uid":"h-003-c002-gc001","component":"carousel","name":"Tutorial pemrograman yang bisa langsung dipakai","text":"Setiap tutorial disusun langkah demi langkah, lengkap dengan contoh kode dan penjelasan alasan di baliknya, sehingga bisa langsung kamu coba di proyek sendiri."},{"uid":"h-003-c002-gc002","component":"carousel","name":"Tips web yang ringkas dan relevan","text":"Catatan singkat tentang performa, aksesibilitas, dan praktik terbaik pengembangan web yang sering terlewat, ditulis tanpa basa-basi."},{"uid":"h-003-c002-gc003","component":"carousel","name":"Ulasan perangkat tanpa bias","text":"Pandangan jujur tentang perangkat dan alat yang saya pakai sehari-hari, termasuk kelebihan, kekurangan, dan untuk siapa alat tersebut cocok."},{"uid":"h-003-c002-gc004","component":"carousel","name":"Catatan belajar yang terbuka","text":"Saya juga menulis kesalahan dan pelajaran yang saya dapat saat belajar, supaya kamu bisa melewati jalan yang sama dengan lebih cepat."},{"uid":"h-004","name":"about","content":"h-004-c001, h-004-c002, h-004-c003"},{"uid":"h-004-c001","name":"title","text":"Tentang catatankode.dev"},{"uid":"h-004-c002","name":"description","text":"catatankode.dev dikelola oleh Andi Pratama sebagai ruang untuk mendokumentasikan perjalanan belajar teknologi. Fokusnya sederhana: menulis catatan yang jelas, dapat diuji, dan bermanfaat bagi siapa pun yang sedang membangun sesuatu di web."},{"uid":"h-004-c003","name":"media"},{"uid":"h-005","name":"cta","content":"h-005-c001, h-005-c002, h-005-c003"},{"uid":"h-005-c001","name":"title","text":"Ada topik yang ingin dibahas?"},{"uid":"h-005-c002","name":"description","text":"Saya senang menerima pertanyaan, koreksi, atau usulan topik. Kirim pesan lewat email dan mari berdiskusi."},{"uid":"h-005-c003","name":"actions","content":"h-005-c003-c001"},{"uid":"h-005-c003-c001","name":"action","text":"Kirim Email"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":24,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
+const HOMEPAGE_SEED = {"prefix":"aio:catatankode-dev:0.3.4:2026-12-19T02:47:14.741Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"key":"menu:menu","component":"menu","name":"menu"},{"key":"hero","name":"hero"},{"key":"hero:eyebrow","name":"eyebrow","text":"Blog Teknologi"},{"key":"hero:title","name":"title","text":"Belajar teknologi lewat catatan yang jernih dan praktis"},{"key":"hero:description","name":"description","text":"Catatan Kode adalah jurnal online Andi Pratama: tutorial pemrograman, tip web sehari-hari, dan ulasan perangkat yang membantumu bekerja lebih efisien."},{"key":"hero:media","name":"media","imageUrl":"https://images.unsplash.com/photo-1498050108023-c5249f4df085"},{"key":"hero:actions","name":"actions"},{"key":"hero:actions:action","name":"action","text":"Baca Artikel"},{"key":"benefits","name":"benefits"},{"key":"benefits:eyebrow","name":"eyebrow","text":"Topik yang Dibahas"},{"key":"carousel:benefits","component":"carousel","name":"benefits"},{"key":"carousel:benefits:1","component":"carousel","name":"Pemrograman","text":"Tutorial dan catatan belajar bahasa pemrograman, dari konsep dasar sampai pola yang dipakai di proyek nyata."},{"key":"carousel:benefits:2","component":"carousel","name":"Tip Web","text":"Cara praktis merapikan HTML, CSS, dan JavaScript agar situsmu lebih cepat, rapi, dan mudah dirawat."},{"key":"carousel:benefits:3","component":"carousel","name":"Ulasan Perangkat","text":"Penilaian jujur laptop, periferal, dan perkakas kerja lain—berdasarkan pemakaian harian untuk koding."},{"key":"carousel:benefits:4","component":"carousel","name":"Karier & Produktivitas","text":"Catatan seputar alur kerja, dokumentasi, dan kebiasaan kecil yang bikin pekerjaan developer lebih tenang."},{"key":"about","name":"about"},{"key":"about:title","name":"title","text":"Ditulis oleh Andi Pratama, dari pengalaman harian"},{"key":"about:description","name":"description","text":"Saya menulis untuk merapikan pikiran dan berbagi apa yang saya pelajari. Setiap artikel berangkat dari masalah nyata, dicoba sendiri, lalu dirangkum agar bisa langsung kamu pakai—tanpa basa-basi dan tanpa istilah yang bikin bingung."},{"key":"about:media","name":"media","imageUrl":"https://images.unsplash.com/photo-1461749280684-dccba630e2f6"},{"key":"cta","name":"cta"},{"key":"cta:title","name":"title","text":"Ada pertanyaan, ide, atau ingin berkolaborasi?"},{"key":"cta:description","name":"description","text":"Saya senang berdiskusi soal teknologi, menerima koreksi, atau membahas topik yang ingin kamu baca. Kirim surel ke saya@catatankode.dev atau kenali dulu latar belakang penulis."},{"key":"cta:actions","name":"actions"},{"key":"cta:actions:action","name":"action","text":"Tentang Penulis"}],"fields":[{"title":"key","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":24,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}},{"query":{"sheetName":"posts","limit":100,"apiKey":"CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"title":"Tips Merawat Kulit","slug":"tips-merawat-kulit","category":"Tips","tags":"kulit, perawatan","summary":"Cara sederhana merawat produk kulit.","body":"Rawat produk kulit dengan lap kering dan krim khusus sebulan sekali.","imageUrl":"https://picsum.photos/seed/kulit/600/400","date":"2026-12-18","author":"Budi Santoso"},{"title":"Dari Bengkel ke Toko","slug":"dari-bengkel-ke-toko","category":"Kabar","tags":"usaha","summary":"Perjalanan usaha kerajinan kulit.","body":"Berawal dari bengkel kecil di Braga, kini punya toko sendiri.","imageUrl":"https://picsum.photos/seed/bengkel/600/400","date":"2026-12-10","author":"Budi Santoso"}],"fields":[{"title":"title","type":"text"},{"title":"slug","type":"text"},{"title":"category","type":"text"},{"title":"tags","type":"text"},{"title":"summary","type":"textarea"},{"title":"body","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"date","type":"text"},{"title":"author","type":"text"}],"meta":{"totalItems":2,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
 homepageSeed(HOMEPAGE_SEED);
-const CACHE_PREFIX = "aio:catatankode-dev:0.3.4:2026-12-18T00:23:48.246Z";
+const CACHE_PREFIX = "aio:catatankode-dev:0.3.4:2026-12-19T02:47:14.741Z";
+const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"};
+const CATALOGUE_PLAN = {"route":"blog","node":"div#posts","shape":"data","query":{"sheetName":"posts","limit":100,"apiKey":"CMSATvSdPiVPaA4UqLGB8nyNIATkf7_ak_To"}};
 const httpService = new HttpService({ url: PRESET.data[0].endpoint, cacheEnabled: true, cachePrefix: CACHE_PREFIX, cacheTtlDays: 1, delay: 0 });
+const DETAIL_PLAN = {"route":"blog","node":"div#posts","page":"/blog/:id","detail":"div#post","shape":"data","key":"slug","open":null};
 
-const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
+/** A page's hash route: its path without slashes ('/produk' to 'produk'); home falls back to its id. */
+const pageRoute = (page) => (String(page.route || "").split("/").filter(Boolean).join("/") || page.id).toLowerCase();
+// A template page ('/produk/:id') is cloned per record at runtime and never answers a route on
+// its own, so it stays out of the page map; every other key is the router's normalised form.
+const pages = Object.fromEntries(
+  PRESET.pages.filter((page) => !pageRoute(page).includes(":")).map((page) => [pageRoute(page), page.content]),
+);
+// Menu links route through the hash router: the menu builder's default onNavigate reports
+// every link as already handled by the host, so its click handler stops before navigating.
+const wireMenu = (content) => {
+  const menu = content && content["div#menu"];
+  if (menu && menu.builder === "menu") menu.config = Object.assign({}, menu.config, { onNavigate: () => false });
+};
+PRESET.pages.forEach((page) => wireMenu(page.content));
 
 /**
  * The home page AST is already straight data in PRESET. The cache is seeded
  * first, so the read is a hit until TTL; a slow or failed source keeps the seed
- * copy embedded in the AST. Rows patch nodes by uid (no marker attributes).
+ * copy embedded in the AST. Rows patch nodes by composite key (no marker attributes).
  */
 const HOMEPAGE_PAGE_ID = "home";
 const homepagePlan = [
   {
-    "uid": "h-001",
+    "key": "menu:menu",
     "path": [
       "div#menu"
     ],
     "kind": "node"
   },
   {
-    "uid": "h-002",
+    "key": "hero",
     "path": [
       "section#hero"
     ],
     "kind": "node"
   },
   {
-    "uid": "h-002-c001",
+    "key": "hero:eyebrow",
     "path": [
       "section#hero",
       "content",
@@ -568,7 +625,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-002-c002",
+    "key": "hero:title",
     "path": [
       "section#hero",
       "content",
@@ -577,7 +634,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-002-c003",
+    "key": "hero:description",
     "path": [
       "section#hero",
       "content",
@@ -586,7 +643,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-002-c004",
+    "key": "hero:media",
     "path": [
       "section#hero",
       "content",
@@ -595,7 +652,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-002-c005",
+    "key": "hero:actions",
     "path": [
       "section#hero",
       "content",
@@ -604,7 +661,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-002-c005-c001",
+    "key": "hero:actions:action",
     "path": [
       "section#hero",
       "content",
@@ -615,14 +672,14 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-003",
+    "key": "benefits",
     "path": [
       "section#benefits"
     ],
     "kind": "node"
   },
   {
-    "uid": "h-003-c001",
+    "key": "benefits:eyebrow",
     "path": [
       "section#benefits",
       "content",
@@ -631,7 +688,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-003-c002",
+    "key": "carousel:benefits",
     "path": [
       "section#benefits",
       "content",
@@ -640,7 +697,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-003-c002-gc001",
+    "key": "carousel:benefits:1",
     "path": [
       "section#benefits",
       "content",
@@ -656,7 +713,7 @@ const homepagePlan = [
     }
   },
   {
-    "uid": "h-003-c002-gc002",
+    "key": "carousel:benefits:2",
     "path": [
       "section#benefits",
       "content",
@@ -672,7 +729,7 @@ const homepagePlan = [
     }
   },
   {
-    "uid": "h-003-c002-gc003",
+    "key": "carousel:benefits:3",
     "path": [
       "section#benefits",
       "content",
@@ -688,7 +745,7 @@ const homepagePlan = [
     }
   },
   {
-    "uid": "h-003-c002-gc004",
+    "key": "carousel:benefits:4",
     "path": [
       "section#benefits",
       "content",
@@ -704,14 +761,14 @@ const homepagePlan = [
     }
   },
   {
-    "uid": "h-004",
+    "key": "about",
     "path": [
       "section#about"
     ],
     "kind": "node"
   },
   {
-    "uid": "h-004-c001",
+    "key": "about:title",
     "path": [
       "section#about",
       "content",
@@ -720,7 +777,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-004-c002",
+    "key": "about:description",
     "path": [
       "section#about",
       "content",
@@ -729,7 +786,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-004-c003",
+    "key": "about:media",
     "path": [
       "section#about",
       "content",
@@ -738,14 +795,14 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-005",
+    "key": "cta",
     "path": [
       "section#cta"
     ],
     "kind": "node"
   },
   {
-    "uid": "h-005-c001",
+    "key": "cta:title",
     "path": [
       "section#cta",
       "content",
@@ -754,7 +811,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-005-c002",
+    "key": "cta:description",
     "path": [
       "section#cta",
       "content",
@@ -763,7 +820,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-005-c003",
+    "key": "cta:actions",
     "path": [
       "section#cta",
       "content",
@@ -772,7 +829,7 @@ const homepagePlan = [
     "kind": "node"
   },
   {
-    "uid": "h-005-c003-c001",
+    "key": "cta:actions:action",
     "path": [
       "section#cta",
       "content",
@@ -784,6 +841,7 @@ const homepagePlan = [
   }
 ];
 const homepageReady = homepageHydrate(pages[HOMEPAGE_PAGE_ID], homepagePlan, httpService, HOMEPAGE_QUERY);
+const catalogueReady = catalogueHydrate(pages, CATALOGUE_PLAN, httpService);
 
 
 /**
@@ -801,7 +859,7 @@ const pageDefinitions = [
     ]
   },
   {
-    "route": "posts",
+    "route": "blog",
     "requires": [
       "article",
       "menu",
@@ -809,7 +867,7 @@ const pageDefinitions = [
     ]
   },
   {
-    "route": "post",
+    "route": "blog/:id",
     "requires": [
       "article",
       "menu",
@@ -817,7 +875,7 @@ const pageDefinitions = [
     ]
   },
   {
-    "route": "about",
+    "route": "tentang",
     "requires": [
       "article",
       "menu",
@@ -860,21 +918,123 @@ function mount(owner) {
 }
 PRESET.pages.forEach((page) => mount(page.content));
 
-const app = new AioApp({
-  container: document.querySelector("#app"),
-  defaultRoute: PRESET.pages[0]?.id,
-  theme: PRESET.theme,
-  source: { pages },
-});
+class SiteRouter extends HashRouter {
+  parseUrlHash() {
+    const [path, query] = window.location.hash.split("?");
+    const theme = new URLSearchParams(query || "").get("theme")
+      || this._normalizeTheme(localStorage.getItem("active_theme")) || this.currentThemeId || "default";
+    const route = this._path(path);
+    if (!route) return this.redirect(this.defaultRoute, theme);
+    if (!pages[route]) return this._miss(route, theme);
+    this.currentThemeId = theme;
+    localStorage.setItem("active_theme", theme);
+    return { route, theme, fragment: "" };
+  }
 
-pageDefinitions.forEach((definition) => app.registerPage(definition));
+  navigate(routeId, themeId, fragmentId = "") {
+    const route = this._path(routeId);
+    const theme = this._normalizeTheme(themeId) || this.currentThemeId || "default";
+    if (!pages[route]) return this._miss(route, theme);
+    const state = { route, theme, fragment: String(fragmentId || "").replace(/^#/, "") };
+    this.currentThemeId = theme;
+    localStorage.setItem("active_theme", theme);
+    window.history.pushState(null, "", this._buildHash(state));
+    this.onRouteChanged(state);
+  }
 
-app
-  .registerModule(registry)
-  .registerModule(HashRouter)
-  .registerModule(DOMRenderer)
-  .registerModule(httpService)
-  .registerModule(AnimationsService);
+  /** Hash path → route key; lower case, as AioApp normalises every route key. */
+  _path(value) {
+    const raw = String(value || "").trim().replace(/^#/, "");
+    let decoded = raw;
+    try { decoded = decodeURIComponent(raw); } catch (error) { /* keep the raw path */ }
+    return decoded.split("/").filter(Boolean).join("/").toLowerCase();
+  }
+
+  /** Unknown route: a stale detail link lands on its list, a bare anchor scrolls the default page. */
+  _miss(route, theme) {
+    const base = route.split("/")[0];
+    const target = route.includes("/") && pages[base] ? base : this.defaultRoute;
+    return this.redirect(target, theme, route.includes("/") ? "" : route);
+  }
+}
+
+/** The article builder reads fields the Sheet headers spell differently. */
+function detailRecord(row, id) {
+  return Object.assign({}, row, {
+    slug: row.slug || id,
+    thumbnail: row.thumbnail || row.imageUrl || "",
+    largeCover: row.largeCover || row.imageUrl || "",
+    body: row.body || row.description || "",
+  });
+}
+
+function detailPages(pages, preset, plan) {
+  if (!plan) return;
+  const list = pages[plan.route];
+  const node = list && list[plan.node];
+  if (!node) return;
+  const rows = Array.isArray(node.content) ? node.content : (node.content && (node.content.data || node.content.items)) || [];
+  if (!Array.isArray(rows) || !rows.length) return;
+  const template = (preset.pages || []).find((page) => page.route === plan.page);
+  if (!template) return;
+  if (plan.open === "actions") {
+    const id = String(plan.node || "").split("#")[1];
+    const styleId = "bridge-actions-" + id;
+    if (id && !document.getElementById(styleId)) {
+      const style = document.createElement("style");
+      style.id = styleId;
+      // The grid paints its caption over the item, so the action row needs to sit above it.
+      style.textContent = "#" + id + " .item .actions { position: relative; z-index: 2; }";
+      document.head.appendChild(style);
+    }
+  }
+  if (plan.open === "config") {
+    node.config = Object.assign({}, node.config, {
+      onOpen: (record) => {
+        location.hash = "/" + plan.route + "/" + encodeURIComponent(String((record && record[plan.key]) || ""));
+      },
+    });
+  }
+  rows.forEach((row) => {
+    const id = String((row && (row[plan.key] || row.id)) || "").trim();
+    if (!id) return;
+    // The article builder reads fields the Sheet headers spell differently, and the list row is
+    // where it reads: the aliases go on the row the emitted app owns, never back to the Sheet.
+    if (plan.shape === "data") {
+      row.slug = row.slug || id;
+      row.thumbnail = row.thumbnail || row.imageUrl || "";
+    }
+    const content = JSON.parse(JSON.stringify(template.content));
+    const target = content[plan.detail];
+    if (!target) return;
+    if (plan.shape === "record") {
+      target.content = Object.assign({}, row);
+      target.config = Object.assign({}, target.config, { onBack: () => { location.hash = "/" + plan.route; } });
+    } else {
+      target.content = { data: [detailRecord(row, id)] };
+      target.config = Object.assign({}, target.config, { initialView: "detail", initialSlug: id, recommendation: 0 });
+    }
+    wireMenu(content);
+    pages[plan.route + "/" + id.toLowerCase()] = content;
+    if (plan.open === "actions" && !row.actions) {
+      const href = "/" + plan.route + "/" + encodeURIComponent(id);
+      row.actions = [{
+        label: "Detail",
+        href,
+        // The grid opens its lightbox from the item's own click; this stops the bubble so the
+        // route change is the only thing that happens.
+        onClick: (event) => { event.preventDefault(); event.stopPropagation(); location.hash = href; },
+      }];
+    }
+  });
+  // product-card-grid writes '/' + imageUrl, so a scheme would become '/https://…'. The list
+  // rows get the scheme stripped ('//host/…' is already absolute); the detail copy keeps the URL.
+  if (plan.open === "config" && Array.isArray(node.content)) {
+    node.content = node.content.map((row) => Object.assign({}, row, {
+      imageUrl: String((row && row.imageUrl) || "").replace(/^https?:/i, ""),
+    }));
+  }
+}
 
 /**
  * One preload pass before the first paint.
@@ -887,6 +1047,24 @@ app
 const requiredComponents = [...new Set(pageDefinitions.flatMap((definition) => definition.requires))];
 await registry.load(requiredComponents);
 await homepageReady;
+await catalogueReady;
+detailPages(pages, PRESET, DETAIL_PLAN);
+
+const app = new AioApp({
+  container: document.querySelector("#app"),
+  defaultRoute: PRESET.pages[0] ? pageRoute(PRESET.pages[0]) : undefined,
+  theme: PRESET.theme,
+  source: { pages },
+});
+
+pageDefinitions.forEach((definition) => app.registerPage(definition));
+
+app
+  .registerModule(registry)
+  .registerModule(SiteRouter)
+  .registerModule(DOMRenderer)
+  .registerModule(httpService)
+  .registerModule(AnimationsService);
 
 document.addEventListener("click", (event) => {
   const target = event.target;
